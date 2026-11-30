@@ -945,5 +945,95 @@
     "sourceType": "api",
     "intern": false,
     "fetchedAt": "2026-11-26T16:40:29.692469+00:00"
+  },
+  {
+    "id": "0e681dda7b98",
+    "title": "Remote Office Assistant",
+    "company": "Coalition Technologies",
+    "location": "Worldwide",
+    "exp": "2–5 years",
+    "cat": "Engineering",
+    "skills": [
+      "CSS",
+      "excel",
+      "frontend",
+      "git",
+      "html"
+    ],
+    "url": "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495",
+    "sourceType": "api",
+    "intern": false,
+    "fetchedAt": "2026-11-30T18:50:53.634529+00:00"
+  },
+  {
+    "id": "379e337db874",
+    "title": "Inside Sales Contractor",
+    "company": "Credit Wellness, LLC",
+    "location": "Worldwide",
+    "exp": "2–5 years",
+    "cat": "Engineering",
+    "skills": [
+      "CRM",
+      "google sheets",
+      "financial services",
+      "Inside Sales"
+    ],
+    "url": "https://remotive.com/remote-jobs/sales/inside-sales-contractor-2086540",
+    "sourceType": "api",
+    "intern": false,
+    "fetchedAt": "2026-11-30T18:50:53.634529+00:00"
+  },
+  {
+    "id": "a879b0bd0f1a",
+    "title": "Tier III Service Desk Engineer",
+    "company": "Unio Digital",
+    "location": "Worldwide",
+    "exp": "2–5 years",
+    "cat": "Engineering",
+    "skills": [
+      "azure",
+      "cisco",
+      "security",
+      "video",
+      "documentation"
+    ],
+    "url": "https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045",
+    "sourceType": "api",
+    "intern": false,
+    "fetchedAt": "2026-11-30T18:50:53.634529+00:00"
+  },
+  {
+    "id": "154006da95e1",
+    "title": "Freelance Writer",
+    "company": "IAPWE",
+    "location": "Worldwide",
+    "exp": "2–5 years",
+    "cat": "Engineering",
+    "skills": [
+      "REST"
+    ],
+    "url": "https://remotive.com/remote-jobs/writing/freelance-writer-1185979",
+    "sourceType": "api",
+    "intern": false,
+    "fetchedAt": "2026-11-30T18:50:53.634529+00:00"
+  },
+  {
+    "id": "530480909cac",
+    "title": "Freelance Copywriter",
+    "company": "Coalition Technologies",
+    "location": "Worldwide",
+    "exp": "2–5 years",
+    "cat": "Engineering",
+    "skills": [
+      "accounting",
+      "excel",
+      "research",
+      "data analysis",
+      "bookkeeping"
+    ],
+    "url": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306",
+    "sourceType": "api",
+    "intern": false,
+    "fetchedAt": "2026-11-30T18:50:53.634529+00:00"
   }
 ]
